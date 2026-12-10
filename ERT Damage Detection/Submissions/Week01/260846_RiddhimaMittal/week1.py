@@ -38,7 +38,7 @@ def design_matrix(x, d, L, J, offset=True):
 def solve_normal(A, b):
     """Solve min ||A theta - b|| with the normal equations (A^T A) theta = A^T b.
     Use np.linalg.solve, not lstsq or inv."""
-    raise NotImplementedError  # TODO
+    return np.linalg.solve(A.T @ A, A.T @ b)
 
 
 def solve_lstsq(A, b):
