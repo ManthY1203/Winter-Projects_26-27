@@ -25,11 +25,11 @@ def design_matrix(x, d, L, J, offset=True):
     """
     x = np.asarray(x)
 
-    col1 = J * np.maximum(d - x, 0)
-    col2 = J * (L - np.maximum(x, d))
+    col1= J * np.maximum(d - x, 0)
+    col2= J * (L - np.maximum(x, d))
 
     if offset:
-        col3 = np.ones(len(x))
+        col3 =np.ones(len(x))
         return np.column_stack((col1, col2, col3))
 
     return np.column_stack((col1, col2))
@@ -38,7 +38,7 @@ def design_matrix(x, d, L, J, offset=True):
 def solve_normal(A, b):
     """Solve min ||A theta - b|| with the normal equations (A^T A) theta = A^T b.
     Use np.linalg.solve, not lstsq or inv."""
-    return np.linalg.solve(A.T @ A, A.T @ b)
+    return np.linalg.solve(A.T @ A, A.T @ b) 
 
 
 def solve_lstsq(A, b):
@@ -52,4 +52,24 @@ def fit_bar(x, v, d, L, current, area, offset=True):
     Returns a dict with keys 'sigma1', 'sigma2' [S/m] and 'v0' [V]
     ('v0' must be 0.0 when offset=False). Use solve_lstsq.
     """
-    raise NotImplementedError  # TODO
+    J =current/area
+
+    A = design_matrix(x, d, L, J, offset)
+    
+    theta =solve_lstsq(A, v)
+    rho1 =theta[0]
+    rho2 =theta[1] 
+    sigma1= 1/rho1
+    sigma2= 1/rho2
+
+    if offset:
+        v0 = theta[2]
+    else:
+        v0 = 0.0
+
+    return {
+        'sigma1': sigma1,
+        'sigma2': sigma2,
+        'v0': v0
+    }
+
