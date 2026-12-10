@@ -43,7 +43,7 @@ def solve_normal(A, b):
 
 def solve_lstsq(A, b):
     """Solve min ||A theta - b|| with np.linalg.lstsq."""
-    raise NotImplementedError  # TODO
+    return np.linalg.lstsq(A, b, rcond=None)[0]
 
 
 def fit_bar(x, v, d, L, current, area, offset=True):
