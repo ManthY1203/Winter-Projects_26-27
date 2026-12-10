@@ -23,7 +23,16 @@ def design_matrix(x, d, L, J, offset=True):
     J  : current density I/A [A/m^2]
     Returns an array of shape (len(x), 2) or (len(x), 3).
     """
-    raise NotImplementedError  # TODO
+    x = np.asarray(x)
+
+    col1 = J * np.maximum(d - x, 0)
+    col2 = J * (L - np.maximum(x, d))
+
+    if offset:
+        col3 = np.ones(len(x))
+        return np.column_stack((col1, col2, col3))
+
+    return np.column_stack((col1, col2))
 
 
 def solve_normal(A, b):
