@@ -9,10 +9,7 @@ print("Current working directory:", Path.cwd())
 
 data_path = Path("ERT Damage Detection/Assignments/Week01/data/260846_RiddhimaMittal.npz")
 
-print("Full path:", data_path.resolve())
-print("File exists:", data_path.exists())
-
-"""D = np.load("ERT Damage Detection/Assignments/Week01/data/260846_RiddhimaMittal.npz")
+D = np.load("ERT Damage Detection/Assignments/Week01/data/260846_RiddhimaMittal.npz")
 
 # C1: Fit with offset=0
 result = fit_bar(
@@ -152,4 +149,4 @@ E2 = J / result_offset["sigma2"]
 
 print("\nElectric Fields")
 print("E1:", E1, "V/m")
-print("E2:", E2, "V/m") """
+print("E2:", E2, "V/m")
