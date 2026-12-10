@@ -1,10 +1,18 @@
 import numpy as np
 import matplotlib.pyplot as plt
 import os
-
+from sklearn.linear_model import LinearRegression
 from week1 import fit_bar, design_matrix
+from pathlib import Path
 
-D = np.load("ERT Damage Detection/Assignments/Week01/data/260846_RiddhimaMittal.npz")
+print("Current working directory:", Path.cwd())
+
+data_path = Path("ERT Damage Detection/Assignments/Week01/data/260846_RiddhimaMittal.npz")
+
+print("Full path:", data_path.resolve())
+print("File exists:", data_path.exists())
+
+"""D = np.load("ERT Damage Detection/Assignments/Week01/data/260846_RiddhimaMittal.npz")
 
 # C1: Fit with offset=0
 result = fit_bar(
@@ -45,7 +53,6 @@ print("\nResiduals (mV):")
 print(residuals)
 
 # Plotting residuals
-
 os.makedirs("figures", exist_ok=True)
 
 plt.figure(figsize=(9, 5))
@@ -77,7 +84,7 @@ result_offset = fit_bar(
     offset=True
 )
 
-print("\C3 (With Offset)")
+print("C3 (With Offset)")
 print("Sigma 1:", result_offset["sigma1"], "S/m")
 print("Sigma 2:", result_offset["sigma2"], "S/m")
 print("Voltage offset:", result_offset["v0"], "V")
@@ -102,7 +109,7 @@ residuals_offset = (D["v"] - v_predicted_offset) * 1000
 # Calculate residual RMS in mV
 rms_offset = np.sqrt(np.mean(residuals_offset**2))
 
-print("\n--- C3 Residual Analysis ---")
+print("C3 Residual Analysis")
 print("Residual RMS:", rms_offset, "mV")
 print("Noise standard deviation:", D["noise_std"] * 1000, "mV")
 
@@ -125,3 +132,24 @@ plt.grid(True)
 
 plt.savefig("figures/residuals_with_offset.png", dpi=300)
 plt.show()
+
+# C4: Compare with Scikit-learn
+
+model = LinearRegression()
+model.fit(A, D["v"])
+
+print("C4: Scikit-learn")
+print("Coefficients:", model.coef_)
+print("Intercept:", model.intercept_)
+
+print("\nOur three-parameter fit:")
+print(theta_offset)
+
+# Electric fields
+
+E1 = J / result_offset["sigma1"]
+E2 = J / result_offset["sigma2"]
+
+print("\nElectric Fields")
+print("E1:", E1, "V/m")
+print("E2:", E2, "V/m") """
