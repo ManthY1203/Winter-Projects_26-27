@@ -1,0 +1,590 @@
+$date
+	Thu Dec 10 23:47:40 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb_sub $end
+$var wire 3 ! sub3 [2:0] $end
+$var wire 1 " overflow $end
+$var reg 3 # a3 [2:0] $end
+$var reg 3 $ b3 [2:0] $end
+$scope module test $end
+$var wire 3 % a [2:0] $end
+$var wire 3 & b [2:0] $end
+$var wire 1 " overflow $end
+$var wire 3 ' sub [2:0] $end
+$var wire 3 ( negation [2:0] $end
+$var wire 1 ) cout $end
+$scope module C0 $end
+$var wire 3 * a [2:0] $end
+$var wire 3 + ones [2:0] $end
+$var wire 3 , int_c [2:0] $end
+$var wire 3 - b [2:0] $end
+$scope module B0 $end
+$var wire 1 . a $end
+$var wire 1 / b $end
+$var wire 1 0 cin $end
+$var wire 1 1 cout $end
+$var wire 1 2 out $end
+$upscope $end
+$scope module B1 $end
+$var wire 1 3 a $end
+$var wire 1 4 b $end
+$var wire 1 5 cin $end
+$var wire 1 6 cout $end
+$var wire 1 7 out $end
+$upscope $end
+$scope module B2 $end
+$var wire 1 8 a $end
+$var wire 1 9 b $end
+$var wire 1 : cin $end
+$var wire 1 ; cout $end
+$var wire 1 < out $end
+$upscope $end
+$upscope $end
+$scope module c1 $end
+$var wire 3 = a3 [2:0] $end
+$var wire 3 > b3 [2:0] $end
+$var wire 3 ? sum3 [2:0] $end
+$var wire 2 @ internal_c [1:0] $end
+$var wire 1 ) carry $end
+$scope module A0 $end
+$var wire 1 A a $end
+$var wire 1 B b $end
+$var wire 1 C cin $end
+$var wire 1 D cout $end
+$var wire 1 E out $end
+$upscope $end
+$scope module A1 $end
+$var wire 1 F a $end
+$var wire 1 G b $end
+$var wire 1 H cin $end
+$var wire 1 I cout $end
+$var wire 1 J out $end
+$upscope $end
+$scope module A2 $end
+$var wire 1 K a $end
+$var wire 1 L b $end
+$var wire 1 M cin $end
+$var wire 1 ) cout $end
+$var wire 1 N out $end
+$upscope $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+0N
+0M
+0L
+0K
+0J
+0I
+0H
+0G
+0F
+0E
+0D
+0C
+0B
+0A
+b0 @
+b0 ?
+b0 >
+b0 =
+0<
+1;
+1:
+09
+18
+07
+16
+15
+04
+13
+02
+11
+00
+1/
+1.
+b0 -
+b111 ,
+b111 +
+b0 *
+0)
+b0 (
+b0 '
+b0 &
+b0 %
+b0 $
+b0 #
+0"
+b0 !
+$end
+#5
+1)
+1M
+1L
+0;
+b10 @
+1I
+1<
+0:
+1G
+b1 ,
+06
+b110 (
+b110 -
+b110 >
+17
+b0 !
+b0 '
+b0 ?
+0J
+03
+b101 +
+1F
+b10 $
+b10 &
+b10 *
+b10 #
+b10 %
+b10 =
+#10
+0L
+b10 (
+b10 -
+b10 >
+0<
+b0 !
+b0 '
+b0 ?
+0N
+08
+b1 +
+1K
+b110 $
+b110 &
+b110 *
+b110 #
+b110 %
+b110 =
+#15
+1L
+1<
+1:
+1)
+0G
+b11 ,
+16
+0N
+b100 (
+b100 -
+b100 >
+07
+0M
+b0 !
+b0 '
+b0 ?
+0J
+b0 @
+0I
+13
+b11 +
+0F
+b100 $
+b100 &
+b100 *
+b100 #
+b100 %
+b100 =
+#20
+1M
+1I
+1H
+0:
+b11 @
+1D
+1G
+06
+17
+1B
+05
+1L
+0;
+12
+b0 ,
+01
+b111 (
+b111 -
+b111 >
+1<
+0E
+1J
+b10 !
+b10 '
+b10 ?
+0N
+1)
+0.
+18
+b110 +
+1A
+1F
+0K
+b1 $
+b1 &
+b1 *
+b11 #
+b11 %
+b11 =
+#25
+0"
+0M
+0)
+0I
+0N
+0G
+0L
+1J
+07
+b1 (
+b1 -
+b1 >
+0<
+0H
+b11 !
+b11 '
+b11 ?
+1E
+b0 @
+0D
+03
+08
+b0 +
+0A
+b111 $
+b111 &
+b111 *
+b10 #
+b10 %
+b10 =
+#30
+1)
+1M
+1I
+1G
+1J
+b11 (
+b11 -
+b11 >
+17
+1H
+0E
+b11 @
+1D
+b10 !
+b10 '
+b10 ?
+0N
+13
+b10 +
+1A
+1K
+b101 $
+b101 &
+b101 *
+b111 #
+b111 %
+b111 =
+#35
+0M
+0I
+1L
+1<
+0H
+1:
+1E
+b0 @
+0D
+0G
+16
+07
+0B
+15
+b100 (
+b100 -
+b100 >
+02
+b11 ,
+11
+b1 !
+b1 '
+b1 ?
+0J
+1.
+b11 +
+0F
+b100 $
+b100 &
+b100 *
+b101 #
+b101 %
+b101 =
+#40
+1H
+0E
+b1 @
+1D
+1J
+0:
+1B
+05
+0G
+06
+1L
+0;
+12
+b0 ,
+01
+07
+b101 (
+b101 -
+b101 >
+1<
+b110 !
+b110 '
+b110 ?
+1N
+0)
+0.
+03
+18
+b100 +
+0K
+b11 $
+b11 &
+b11 *
+b1 #
+b1 %
+b1 =
+#45
+0J
+0H
+b101 !
+b101 '
+b101 ?
+1E
+b0 @
+0D
+0A
+b0 #
+b0 %
+b0 =
+#50
+1M
+b10 @
+1I
+0"
+1G
+b111 (
+b111 -
+b111 >
+17
+0J
+b101 !
+b101 '
+b101 ?
+1N
+1)
+13
+b110 +
+1F
+1K
+b1 $
+b1 &
+b1 *
+b110 #
+b110 %
+b110 =
+#55
+0G
+0J
+b101 (
+b101 -
+b101 >
+07
+1H
+b100 !
+b100 '
+b100 ?
+0E
+b11 @
+1D
+03
+b100 +
+1A
+b11 $
+b11 &
+b11 *
+b111 #
+b111 %
+b111 =
+#60
+0)
+1N
+0L
+0M
+b1 (
+b1 -
+b1 >
+0<
+0H
+0I
+1E
+b0 @
+0D
+b101 !
+b101 '
+b101 ?
+0J
+08
+b0 +
+0A
+0F
+b111 $
+b111 &
+b111 *
+b100 #
+b100 %
+b100 =
+#65
+1M
+1I
+1H
+1"
+0E
+b11 @
+1D
+0J
+b100 !
+b100 '
+b100 ?
+1N
+1A
+1F
+0K
+b11 #
+b11 %
+b11 =
+#70
+1L
+1<
+1"
+1:
+16
+1N
+0B
+15
+0G
+0M
+02
+b11 ,
+11
+b100 (
+b100 -
+b100 >
+07
+0H
+0I
+0E
+b0 @
+0D
+b100 !
+b100 '
+b100 ?
+0J
+1.
+13
+b11 +
+0A
+0F
+b100 $
+b100 &
+b100 *
+b0 #
+b0 %
+b0 =
+#75
+1J
+0:
+1E
+1G
+06
+17
+1B
+05
+1L
+0;
+12
+b0 ,
+01
+b111 (
+b111 -
+b111 >
+1<
+1"
+b11 !
+b11 '
+b11 ?
+0N
+1)
+0.
+18
+b110 +
+1K
+b1 $
+b1 &
+b1 *
+b100 #
+b100 %
+b100 =
+#80
+1"
+0N
+0M
+0I
+0B
+15
+1G
+1J
+02
+b1 ,
+11
+b110 (
+b110 -
+b110 >
+17
+0H
+b11 !
+b11 '
+b11 ?
+1E
+b0 @
+0D
+1.
+03
+b101 +
+1A
+b10 $
+b10 &
+b10 *
+b101 #
+b101 %
+b101 =
+#85
