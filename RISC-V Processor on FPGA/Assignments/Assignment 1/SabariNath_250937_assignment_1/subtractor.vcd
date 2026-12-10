@@ -1,0 +1,102 @@
+$date
+	Thu Dec 10 22:17:47 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_subtractor_3bit $end
+$var wire 1 ! overflow $end
+$var wire 3 " diff [2:0] $end
+$var reg 3 # a [2:0] $end
+$var reg 3 $ b [2:0] $end
+$scope module uut $end
+$var wire 3 % a [2:0] $end
+$var wire 3 & b [2:0] $end
+$var wire 1 ! overflow $end
+$var wire 3 ' diff [2:0] $end
+$var wire 3 ( b_twos_comp [2:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b111 (
+b10 '
+b1 &
+b11 %
+b1 $
+b11 #
+b10 "
+0!
+$end
+#10000
+b10 (
+b110 $
+b110 &
+b11 "
+b11 '
+b1 #
+b1 %
+#20000
+b11 (
+b101 $
+b101 &
+b10 "
+b10 '
+b111 #
+b111 %
+#30000
+b110 (
+b10 $
+b10 &
+b0 "
+b0 '
+b10 #
+b10 %
+#40000
+b10 (
+b110 $
+b110 &
+b0 "
+b0 '
+b110 #
+b110 %
+#50000
+b101 (
+b11 $
+b11 &
+b110 "
+b110 '
+b1 #
+b1 %
+#60000
+0!
+b111 (
+b1 $
+b1 &
+b100 "
+b100 '
+b101 #
+b101 %
+#70000
+b110 "
+b110 '
+b1 (
+b111 $
+b111 &
+#80000
+1!
+b10 (
+b110 $
+b110 &
+b100 "
+b100 '
+b10 #
+b10 %
+#90000
