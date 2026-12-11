@@ -1,0 +1,13 @@
+{
+"Sigma1false": 1.5562944093018933 S/m,
+"Sigma2false": 0.27331818098663774 S/m,
+"Sigma1true": 1.740838379109938 S/m,
+"Sigma2true": 0.26011221603137347 S/m,
+"Voltageoffset": -0.07399798041115778 V,
+"ResidualRMStrue": 4.192039116842392 mV,
+"Noise standard deviation": 5.0 mV,
+"Coefficients": [0.57443586 3.84449456],
+"Intercept": -0.07399798041115768,
+"E1": 5.744358649257742 V/m,
+"E2": 38.44494561837053 V/m,
+}
