@@ -1,0 +1,82 @@
+$date
+	Fri Dec 11 08:15:12 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module testbench $end
+$var wire 4 ! out [3:0] $end
+$var reg 3 " A [2:0] $end
+$var reg 3 # B [2:0] $end
+$scope module uut $end
+$var wire 3 $ A [2:0] $end
+$var wire 3 % B [2:0] $end
+$var wire 4 & out [3:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b10 &
+b1 %
+b11 $
+b1 #
+b11 "
+b10 !
+$end
+#10
+b101 #
+b101 %
+b0 !
+b0 &
+b101 "
+b101 $
+#20
+b0 #
+b0 %
+b1110 !
+b1110 &
+b110 "
+b110 $
+#30
+b11 #
+b11 %
+b1001 !
+b1001 &
+b100 "
+b100 $
+#40
+b100 #
+b100 %
+b111 !
+b111 &
+b11 "
+b11 $
+#50
+b101 #
+b101 %
+b1 !
+b1 &
+b110 "
+b110 $
+#60
+b110 #
+b110 %
+b1111 !
+b1111 &
+b101 "
+b101 $
+#70
+b100 #
+b100 %
+b100 !
+b100 &
+b0 "
+b0 $
+#80

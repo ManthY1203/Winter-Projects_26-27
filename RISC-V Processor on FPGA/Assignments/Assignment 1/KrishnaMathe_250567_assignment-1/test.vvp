@@ -1,0 +1,82 @@
+#! /usr/bin/vvp
+:ivl_version "12.0 (stable)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/system.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/vhdl_sys.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/vhdl_textio.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/v2005_math.vpi";
+:vpi_module "/usr/lib/x86_64-linux-gnu/ivl/va_math.vpi";
+S_0x60190adfd6b0 .scope module, "testbench" "testbench" 2 1;
+ .timescale 0 0;
+v0x60190ae125b0_0 .var/s "A", 2 0;
+v0x60190ae12670_0 .var/s "B", 2 0;
+v0x60190ae12740_0 .net/s "out", 3 0, L_0x60190ae12a50;  1 drivers
+S_0x60190adfd840 .scope module, "uut" "signed_subtractor" 2 6, 3 1 0, S_0x60190adfd6b0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 3 "A";
+    .port_info 1 /INPUT 3 "B";
+    .port_info 2 /OUTPUT 4 "out";
+v0x60190adfda70_0 .net/s "A", 2 0, v0x60190ae125b0_0;  1 drivers
+v0x60190ae12180_0 .net/s "B", 2 0, v0x60190ae12670_0;  1 drivers
+v0x60190ae12260_0 .net/s *"_ivl_0", 3 0, L_0x60190ae12840;  1 drivers
+v0x60190ae12320_0 .net/s *"_ivl_2", 3 0, L_0x60190ae12960;  1 drivers
+v0x60190ae12400_0 .net/s "out", 3 0, L_0x60190ae12a50;  alias, 1 drivers
+L_0x60190ae12840 .extend/s 4, v0x60190ae125b0_0;
+L_0x60190ae12960 .extend/s 4, v0x60190ae12670_0;
+L_0x60190ae12a50 .arith/sub 4, L_0x60190ae12840, L_0x60190ae12960;
+    .scope S_0x60190adfd6b0;
+T_0 ;
+    %vpi_call 2 10 "$dumpfile", "wave.vcd" {0 0 0};
+    %vpi_call 2 11 "$dumpvars", 32'sb00000000000000000000000000000000, S_0x60190adfd6b0 {0 0 0};
+    %vpi_call 2 13 "$monitor", "A = %b(%d), B = %b(%d), A-B = %b(%d)", v0x60190ae125b0_0, v0x60190ae125b0_0, v0x60190ae12670_0, v0x60190ae12670_0, v0x60190ae12740_0, v0x60190ae12740_0 {0 0 0};
+    %pushi/vec4 3, 0, 3;
+    %store/vec4 v0x60190ae125b0_0, 0, 3;
+    %pushi/vec4 1, 0, 3;
+    %store/vec4 v0x60190ae12670_0, 0, 3;
+    %delay 10, 0;
+    %pushi/vec4 5, 0, 3;
+    %store/vec4 v0x60190ae125b0_0, 0, 3;
+    %pushi/vec4 5, 0, 3;
+    %store/vec4 v0x60190ae12670_0, 0, 3;
+    %delay 10, 0;
+    %pushi/vec4 6, 0, 3;
+    %store/vec4 v0x60190ae125b0_0, 0, 3;
+    %pushi/vec4 0, 0, 3;
+    %store/vec4 v0x60190ae12670_0, 0, 3;
+    %delay 10, 0;
+    %pushi/vec4 4, 0, 3;
+    %store/vec4 v0x60190ae125b0_0, 0, 3;
+    %pushi/vec4 3, 0, 3;
+    %store/vec4 v0x60190ae12670_0, 0, 3;
+    %delay 10, 0;
+    %pushi/vec4 3, 0, 3;
+    %store/vec4 v0x60190ae125b0_0, 0, 3;
+    %pushi/vec4 4, 0, 3;
+    %store/vec4 v0x60190ae12670_0, 0, 3;
+    %delay 10, 0;
+    %pushi/vec4 6, 0, 3;
+    %store/vec4 v0x60190ae125b0_0, 0, 3;
+    %pushi/vec4 5, 0, 3;
+    %store/vec4 v0x60190ae12670_0, 0, 3;
+    %delay 10, 0;
+    %pushi/vec4 5, 0, 3;
+    %store/vec4 v0x60190ae125b0_0, 0, 3;
+    %pushi/vec4 6, 0, 3;
+    %store/vec4 v0x60190ae12670_0, 0, 3;
+    %delay 10, 0;
+    %pushi/vec4 0, 0, 3;
+    %store/vec4 v0x60190ae125b0_0, 0, 3;
+    %pushi/vec4 4, 0, 3;
+    %store/vec4 v0x60190ae12670_0, 0, 3;
+    %delay 10, 0;
+    %vpi_call 2 31 "$display", "Test Complete" {0 0 0};
+    %vpi_call 2 33 "$finish" {0 0 0};
+    %end;
+    .thread T_0;
+# The file index is used to find the file name in the following table.
+:file_names 4;
+    "N/A";
+    "<interactive>";
+    "testbench.v";
+    "3-bit_signed_subtractor.v";
