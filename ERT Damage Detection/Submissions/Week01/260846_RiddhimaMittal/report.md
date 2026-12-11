@@ -28,3 +28,18 @@ We can see that the residual RMS is 4.192 mV which comparable to the noise stand
 These results (Scikit-learn) match our least-squares solution but Scikit-learn returns the coefficients as [0.574435,3.844494,0.0] and a separate intercept of -0.073998 V, whereas our implementation includes the voltage offset directly as the third coefficient.
 This difference occurs because Scikit-learn uses fit_intercept=True by default. Since our design matrix already contains a column of ones to represent the voltage offset, Scikit-learn estimates the offset separately as its intercept, leaving the coefficient of the constant column as zero.
 Setting fit_intercept=False makes Scikit-learn estimate all three parameters directly through the design matrix, producing coefficients equivalent to our least-squares solution.
+
+## **Part D- Predict then Check**
+
+### Prediction:
+I predict that doubling the measurement noise standard deviation from 5 mV to 10 mV will increase the standard deviation of the estimated conductivity (sigma1) . I expect the uncertainty to increase approximately twofold because the measurement errors have twice the standard deviation. However, the exact ratio may differ due to the finite number of simulated datasets. I will test this prediction using 500 synthetic datasets at each noise level.
+
+I generated 500 fake datasets using the original noise standard deviation and another 500 datasets using twice the original noise standard deviation. Each dataset was fitted using the three-parameter model with a voltage offset.
+
+Standard deviation of estimated σ1 with original noise (5 mV): 0.028979 S/m
+Standard deviation of estimated σ1 with double noise (10 mV): 0.057623 S/m
+Ratio of the two standard deviations: 1.9884
+
+### Comparison and conclusion:
+
+The standard deviation increased by a factor of approximately 1.99 when the noise was doubled, which is very close to the predicted factor of 2. This agrees with my prediction. It is approximately 2 but not absolute due to the finite size of the fake datasets. The simulation demonstrates that increasing measurement noise increases the uncertainty in the estimated conductivity, with the spread approximately proportional to the noise level.
