@@ -1,0 +1,52 @@
+$date
+	Fri Dec 11 20:24:21 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_subtractor $end
+$var wire 4 ! diff [3:0] $end
+$var reg 3 " A [2:0] $end
+$var reg 3 # B [2:0] $end
+$scope module s $end
+$var wire 3 $ A [2:0] $end
+$var wire 4 % A_ext [3:0] $end
+$var wire 3 & B [2:0] $end
+$var wire 4 ' B_ext [3:0] $end
+$var wire 4 ( diff [3:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+b10 (
+b1 '
+b1 &
+b11 %
+b11 $
+b1 #
+b11 "
+b10 !
+$end
+#10000
+b10 #
+b10 &
+b10 '
+b10 "
+b10 $
+b0 !
+b0 (
+b10 %
+#20000
+b1 #
+b1 &
+b1 '
+b110 "
+b110 $
+b1101 !
+b1101 (
+b1110 %
+#30000
