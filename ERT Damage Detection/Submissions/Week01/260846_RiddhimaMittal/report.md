@@ -15,3 +15,16 @@ Sigma 2 (σ2): 0.273318 S/m
 Plot in figures/VoltageOffsetFalse
 
 **C2**
+The residual plot shows a clear systematic pattern rather than random scatter around zero. Before the interface at (x=d), the residuals are positive (except 2) and generally increase. After the interface, they become predominantly negative and decrease further, reaching approximately −60 mV. The residual RMS is approximately 23.60 mV, whereas the measurement noise standard deviation is only 5 mV. Thus, the residual RMS is about 4.72 times larger than the expected measurement noise. This seems to indicate that there is something missing as the data cannot be explained well.
+
+**C3**
+Sigma 1 (σ1): 1.740838 S/m
+Sigma 2 (σ2): 0.260112 S/m
+Voltage offset (v0): -0.073998 V
+Residual RMS: 4.192039 mV
+We can see that the residual RMS is 4.192 mV which comparable to the noise standard deviation of 5mV. The residual plot also shows that most of the values are between +7mV and -7mV. Both these results together are a better explanation for the plots and thus the model I would trust.
+
+**C4**
+These results (Scikit-learn) match our least-squares solution but Scikit-learn returns the coefficients as [0.574435,3.844494,0.0] and a separate intercept of -0.073998 V, whereas our implementation includes the voltage offset directly as the third coefficient.
+This difference occurs because Scikit-learn uses fit_intercept=True by default. Since our design matrix already contains a column of ones to represent the voltage offset, Scikit-learn estimates the offset separately as its intercept, leaving the coefficient of the constant column as zero.
+Setting fit_intercept=False makes Scikit-learn estimate all three parameters directly through the design matrix, producing coefficients equivalent to our least-squares solution.
