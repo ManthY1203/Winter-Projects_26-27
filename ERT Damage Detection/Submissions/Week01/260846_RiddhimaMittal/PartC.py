@@ -6,7 +6,7 @@ from week1 import fit_bar, design_matrix
 from pathlib import Path
 
 DATA_PATH = (
-    Path(__file__).resolve().parents[2]
+    Path(__file__).resolve().parents[3]
     / "Assignments"
     / "Week01"
     / "data"
