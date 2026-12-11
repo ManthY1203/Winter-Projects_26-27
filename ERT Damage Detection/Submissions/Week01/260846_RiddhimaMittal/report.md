@@ -43,3 +43,13 @@ Ratio of the two standard deviations: 1.9884
 ### Comparison and conclusion:
 
 The standard deviation increased by a factor of approximately 1.99 when the noise was doubled, which is very close to the predicted factor of 2. This agrees with my prediction. It is approximately 2 but not absolute due to the finite size of the fake datasets. The simulation demonstrates that increasing measurement noise increases the uncertainty in the estimated conductivity, with the spread approximately proportional to the noise level.
+
+
+## **Part E- AI Use and Hygiene**
+I had to use ChatGPT to extensively review and debug my Python code (I'm quite new to Python and my code took a lot of dubugging) as well as understand the plots. 
+
+One thing it got wrong was how to write the file path for the file I was working in as well as the C4 part where i had to manually change the offset due to the default settings in Scikit. The assignment specifically required LinearRegression() with its default settings on the design matrix with offset=False.
+
+*Please note* 
+
+The file PartCandD.py contains the code for part C (loads my assigned dataset, performs the two and three-parameter fits, generates the residual plots, compares the results with scikit-learn and calculates the electric fields) and part D (the 500 datsets part).
