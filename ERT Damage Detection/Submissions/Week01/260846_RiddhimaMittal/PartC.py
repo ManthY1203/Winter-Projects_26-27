@@ -5,11 +5,15 @@ from sklearn.linear_model import LinearRegression
 from week1 import fit_bar, design_matrix
 from pathlib import Path
 
-print("Current working directory:", Path.cwd())
+DATA_PATH = (
+    Path(__file__).resolve().parents[2]
+    / "Assignments"
+    / "Week01"
+    / "data"
+    / "260846_RiddhimaMittal.npz"
+)
 
-data_path = Path("ERT Damage Detection/Assignments/Week01/data/260846_RiddhimaMittal.npz")
-
-D = np.load("ERT Damage Detection/Assignments/Week01/data/260846_RiddhimaMittal.npz")
+D = np.load(DATA_PATH)
 
 # C1: Fit with offset=0
 result = fit_bar(
