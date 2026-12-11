@@ -1,0 +1,1 @@
+According to me, if the probe noise would get doubled then the conductivity spread will also get approximately doubled. Reason being the linear dependence of least square resistivity on measure voltage. Since σ1 = 1/ρ1 is nearly linear for small errors, the spread of σ1 also roughly doubles.
