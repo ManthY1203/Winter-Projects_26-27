@@ -154,3 +154,59 @@ E2 = J / result_offset["sigma2"]
 print("\nElectric Fields")
 print("E1:", E1, "V/m")
 print("E2:", E2, "V/m")
+
+#Part D
+
+# Use the offset fit as the true model
+v_true = A_offset @ theta_offset
+
+noise_std = D["noise_std"]
+
+rng = np.random.default_rng(42)
+
+sigma1_original_noise = []
+sigma1_double_noise = []
+
+# Generate 500 datasets with original noise
+for i in range(500):
+    fake_v = v_true + rng.normal(0, noise_std, size=len(v_true))
+
+    result_fake = fit_bar(
+        x=D["x"],
+        v=fake_v,
+        d=D["d"],
+        L=D["L"],
+        current=D["current"],
+        area=D["area"],
+        offset=True
+    )
+
+    sigma1_original_noise.append(result_fake["sigma1"])
+
+
+# Generate 500 datasets with twice the noise
+for i in range(500):
+    fake_v = v_true + rng.normal(0, 2 * noise_std, size=len(v_true))
+
+    result_fake = fit_bar(
+        x=D["x"],
+        v=fake_v,
+        d=D["d"],
+        L=D["L"],
+        current=D["current"],
+        area=D["area"],
+        offset=True
+    )
+
+    sigma1_double_noise.append(result_fake["sigma1"])
+
+
+# Calculate standard deviations
+spread_original = np.std(sigma1_original_noise)
+spread_double = np.std(sigma1_double_noise)
+
+print("\nPART D: SIMULATION RESULTS")
+print("Standard deviation with original noise:", spread_original, "S/m")
+print("Standard deviation with double noise:", spread_double, "S/m")
+print("Ratio (double/original):", spread_double / spread_original)
+
