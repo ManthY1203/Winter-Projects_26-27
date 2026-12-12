@@ -69,7 +69,7 @@ E1 = J/σ1 = **7.666 V/m**, E2 = J/σ2 = **65.50 V/m**.
 ## Part D: Predict, then check
 
 **My prediction** (committed in `predictions.md` before running any simulation):
-[paste your prediction from predictions.md here]
+If the probe noise doubles, the spread of my estimate of σ1 would roughly **double** (grow by a factor of about 2). Reasoning: ρ̂1 is a linear function of the measured voltages, so std(ρ̂1) scales directly with the noise. Since σ1 = 1/ρ1, std(σ̂1) ≈ σ1² · std(ρ̂1) for small relative errors, so it also doubles.
 
 **Check.** I used the offset fit as the truth, generated 500 fake datasets at my 25 probe positions, fitted
 each with offset=True, and took the standard deviation of the 500 values of σ̂1.
